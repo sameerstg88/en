@@ -55,10 +55,10 @@ export default function MyGigsScreen() {
         <Text style={styles.headerTitle}>My Gigs</Text>
         <View style={styles.headerActions}>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.messageIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.messageIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.notificationIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.notificationIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
         </View>
       </View>
@@ -115,21 +115,21 @@ function GigCard({
 }) {
   return (
     <View style={cardStyles.card}>
-      <Image source={{ uri: image }} style={cardStyles.image} contentFit="cover" />
+      <Image source={image} style={cardStyles.image} contentFit="cover" />
       <View style={cardStyles.content}>
         <Text style={cardStyles.org}>{org}</Text>
         <Text style={cardStyles.title}>{title}</Text>
         <View style={cardStyles.metaRow}>
-          <Image source={{ uri: EmbodyAssets.locationPinSmall }} style={cardStyles.icon} contentFit="contain" />
+          <Image source={EmbodyAssets.locationPinSmall} style={cardStyles.icon} contentFit="contain" />
           <Text style={cardStyles.metaText}>{location}</Text>
         </View>
         <View style={cardStyles.badgeRow}>
           <View style={cardStyles.badge}>
-            <Image source={{ uri: EmbodyAssets.heartOutline }} style={cardStyles.badgeIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.heartOutline} style={cardStyles.badgeIcon} contentFit="contain" />
             <Text style={cardStyles.badgeText}>{tokens}</Text>
           </View>
           <View style={cardStyles.badge}>
-            <Image source={{ uri: EmbodyAssets.calendarIcon }} style={cardStyles.badgeIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.calendarIcon} style={cardStyles.badgeIcon} contentFit="contain" />
             <Text style={cardStyles.badgeText}>{date}</Text>
           </View>
         </View>

@@ -48,7 +48,7 @@ export default function CustomTabBar({ state, navigation }: BottomTabBarProps) {
     return (
       <TouchableOpacity key={route.key} style={styles.tabItem} onPress={onPress} activeOpacity={0.7}>
         <Image
-          source={{ uri: isFocused ? info.active : info.inactive }}
+          source={isFocused ? info.active : info.inactive}
           style={styles.tabIcon}
           contentFit="contain"
         />
@@ -78,7 +78,7 @@ export default function CustomTabBar({ state, navigation }: BottomTabBarProps) {
       {/* Raised golden map button */}
       <TouchableOpacity style={styles.mapButton} activeOpacity={0.8}>
         <Image
-          source={{ uri: EmbodyAssets.mapCenter }}
+          source={EmbodyAssets.mapCenter}
           style={styles.mapIcon}
           contentFit="contain"
         />

@@ -50,7 +50,7 @@ export default function SignUpScreen() {
       >
         {/* Logo */}
         <Image
-          source={{ uri: EmbodyAssets.logoLight }}
+          source={EmbodyAssets.logoLight}
           style={styles.logo}
           contentFit="contain"
         />
@@ -88,7 +88,7 @@ export default function SignUpScreen() {
             secureTextEntry={!showPassword}
             rightIcon={
               <TouchableOpacity onPress={() => setShowPassword((v) => !v)}>
-                <Image source={{ uri: EmbodyAssets.eyeIcon }} style={styles.eyeIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.eyeIcon} style={styles.eyeIcon} contentFit="contain" />
               </TouchableOpacity>
             }
           />
@@ -100,7 +100,7 @@ export default function SignUpScreen() {
             secureTextEntry={!showConfirm}
             rightIcon={
               <TouchableOpacity onPress={() => setShowConfirm((v) => !v)}>
-                <Image source={{ uri: EmbodyAssets.eyeIcon }} style={styles.eyeIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.eyeIcon} style={styles.eyeIcon} contentFit="contain" />
               </TouchableOpacity>
             }
           />
@@ -137,10 +137,10 @@ export default function SignUpScreen() {
 
         <View style={styles.socialRow}>
           <TouchableOpacity style={styles.socialBtn} activeOpacity={0.8}>
-            <Image source={{ uri: EmbodyAssets.appleIcon }} style={styles.socialIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.appleIcon} style={styles.socialIcon} contentFit="contain" />
           </TouchableOpacity>
           <TouchableOpacity style={styles.socialBtn} activeOpacity={0.8}>
-            <Image source={{ uri: EmbodyAssets.googleIcon }} style={styles.socialIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.googleIcon} style={styles.socialIcon} contentFit="contain" />
           </TouchableOpacity>
         </View>
 

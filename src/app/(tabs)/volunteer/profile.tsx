@@ -19,10 +19,10 @@ export default function ProfileScreen() {
         <Text style={styles.headerTitle}>Profile</Text>
         <View style={styles.headerActions}>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.messageIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.messageIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.notificationIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.notificationIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
         </View>
       </View>
@@ -46,7 +46,7 @@ export default function ProfileScreen() {
             {/* Avatar */}
             <View style={styles.avatarWrapper}>
               <Image
-                source={{ uri: EmbodyAssets.userAvatar }}
+                source={EmbodyAssets.userAvatar}
                 style={styles.avatar}
                 contentFit="cover"
               />
@@ -59,7 +59,7 @@ export default function ProfileScreen() {
               label="Location"
               value="601 Congress Ave, Austin"
               rightIcon={
-                <Image source={{ uri: EmbodyAssets.locationPin }} style={styles.fieldIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.locationPin} style={styles.fieldIcon} contentFit="contain" />
               }
             />
           </View>

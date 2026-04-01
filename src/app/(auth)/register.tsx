@@ -15,17 +15,17 @@ import { EmbodyColors } from '@/constants/theme';
 
 // Registration step 1 assets from Figma
 const ICONS = {
-  heart: 'http://localhost:3845/assets/9aa16bcde98568c57f9ac9250298ebf8db64cc6d.svg',
-  leaf: 'http://localhost:3845/assets/ee49da309a107fa232433c8742849d8aebfbd54d.svg',
-  food: 'http://localhost:3845/assets/973003da118481d9fbec34b81856765615d43fc3.svg',
-  ambulance: 'http://localhost:3845/assets/ea229ad9977bb297c4487d40ab85fb2606cf2035.svg',
-  sport: 'http://localhost:3845/assets/602d09791e77975806169b4bad3447c43a0380a4.svg',
-  education: 'http://localhost:3845/assets/c8e4beaf07c0e253e4cb40a21d9bde37d030f459.svg',
-  health: 'http://localhost:3845/assets/7c1d7cd58e1ecfc8c74b04055c6ffe9e3a8bc664.svg',
-  plus: 'http://localhost:3845/assets/19c2f11644b7cf0b09e8500df613c1a4d4185ddb.svg',
-  tools: 'http://localhost:3845/assets/b0f4afdf919707f9e06800997f87a5d9a8e61a53.svg',
-  search: 'http://localhost:3845/assets/03513762c58d3ce1d63625b52a0ab2f75f2af7c1.svg',
-  cross: 'http://localhost:3845/assets/1f87082b7c0baedc08d33809a85236fc9c749771.svg',
+  heart: require('@/assets/images/placeholder.svg'),
+  leaf: require('@/assets/images/placeholder.svg'),
+  food: require('@/assets/images/placeholder.svg'),
+  ambulance: require('@/assets/images/placeholder.svg'),
+  sport: require('@/assets/images/placeholder.svg'),
+  education: require('@/assets/images/placeholder.svg'),
+  health: require('@/assets/images/placeholder.svg'),
+  plus: require('@/assets/images/placeholder.svg'),
+  tools: require('@/assets/images/placeholder.svg'),
+  search: require('@/assets/images/placeholder.svg'),
+  cross: require('@/assets/images/placeholder.svg'),
 };
 
 const ALL_CAUSES = [
@@ -89,7 +89,7 @@ export default function RegisterScreen() {
         {/* Causes section */}
         <View style={styles.section}>
           <View style={styles.sectionTitleRow}>
-            <Image source={{ uri: ICONS.heart }} style={styles.sectionIcon} contentFit="contain" />
+            <Image source={ICONS.heart} style={styles.sectionIcon} contentFit="contain" />
             <Text style={styles.sectionTitle}>What causes do you care about?</Text>
           </View>
 
@@ -103,7 +103,7 @@ export default function RegisterScreen() {
                   onPress={() => toggleCause(cause.id)}
                   activeOpacity={0.75}
                 >
-                  <Image source={{ uri: cause.icon }} style={styles.chipIcon} contentFit="contain" />
+                  <Image source={cause.icon} style={styles.chipIcon} contentFit="contain" />
                   <Text style={[styles.chipText, active && styles.chipTextActive]}>
                     {cause.label}
                   </Text>
@@ -112,7 +112,7 @@ export default function RegisterScreen() {
             })}
             {/* Others chip */}
             <TouchableOpacity style={styles.chip} activeOpacity={0.75}>
-              <Image source={{ uri: ICONS.plus }} style={styles.chipIcon} contentFit="contain" />
+              <Image source={ICONS.plus} style={styles.chipIcon} contentFit="contain" />
               <Text style={styles.chipText}>Others</Text>
             </TouchableOpacity>
           </View>
@@ -121,7 +121,7 @@ export default function RegisterScreen() {
         {/* Skills section */}
         <View style={styles.section}>
           <View style={styles.sectionTitleRow}>
-            <Image source={{ uri: ICONS.tools }} style={styles.sectionIcon} contentFit="contain" />
+            <Image source={ICONS.tools} style={styles.sectionIcon} contentFit="contain" />
             <Text style={styles.sectionTitle}>
               What skills can you offer?{' '}
               <Text style={styles.optional}>(optional)</Text>
@@ -130,7 +130,7 @@ export default function RegisterScreen() {
 
           {/* Skills search */}
           <View style={styles.searchBox}>
-            <Image source={{ uri: ICONS.search }} style={styles.searchIcon} contentFit="contain" />
+            <Image source={ICONS.search} style={styles.searchIcon} contentFit="contain" />
             <TextInput
               style={styles.searchInput}
               placeholder="Search Skills..."
@@ -146,7 +146,7 @@ export default function RegisterScreen() {
               <View key={skill} style={styles.skillTag}>
                 <Text style={styles.skillTagText}>{skill}</Text>
                 <TouchableOpacity onPress={() => removeSkill(skill)} hitSlop={8}>
-                  <Image source={{ uri: ICONS.cross }} style={styles.removeIcon} contentFit="contain" />
+                  <Image source={ICONS.cross} style={styles.removeIcon} contentFit="contain" />
                 </TouchableOpacity>
               </View>
             ))}

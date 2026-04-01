@@ -27,7 +27,7 @@ export default function EventDetailsScreen() {
         {/* Hero image + gallery */}
         <View style={heroStyles.container}>
           <Image
-            source={{ uri: EmbodyAssets.eventHero }}
+            source={EmbodyAssets.eventHero}
             style={heroStyles.heroImage}
             contentFit="cover"
           />
@@ -39,7 +39,7 @@ export default function EventDetailsScreen() {
             <TouchableOpacity style={heroStyles.backBtn} onPress={() => router.back()}>
               <View style={heroStyles.iconBtnBlur} />
               <Image
-                source={{ uri: EmbodyAssets.mapCenter }}
+                source={EmbodyAssets.mapCenter}
                 style={heroStyles.backIcon}
                 contentFit="contain"
               />
@@ -48,7 +48,7 @@ export default function EventDetailsScreen() {
             <TouchableOpacity style={heroStyles.msgBtn}>
               <View style={heroStyles.iconBtnBlur} />
               <Image
-                source={{ uri: EmbodyAssets.messageIcon }}
+                source={EmbodyAssets.messageIcon}
                 style={heroStyles.backIcon}
                 contentFit="contain"
               />
@@ -57,9 +57,9 @@ export default function EventDetailsScreen() {
 
           {/* Side gallery */}
           <View style={heroStyles.gallery}>
-            {GALLERY.map((uri, i) => (
+            {GALLERY.map((src, i) => (
               <TouchableOpacity key={i} style={[heroStyles.thumbBtn, i === 1 && heroStyles.thumbLarge]}>
-                <Image source={{ uri }} style={StyleSheet.absoluteFillObject} contentFit="cover" />
+                <Image source={src} style={StyleSheet.absoluteFillObject} contentFit="cover" />
               </TouchableOpacity>
             ))}
           </View>
@@ -68,11 +68,11 @@ export default function EventDetailsScreen() {
           <View style={heroStyles.titleOverlay}>
             <Text style={heroStyles.eventTitle}>Beach Cleanup Drive</Text>
             <View style={heroStyles.locationRow}>
-              <Image source={{ uri: EmbodyAssets.locationPin }} style={heroStyles.locationIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.locationPin} style={heroStyles.locationIcon} contentFit="contain" />
               <Text style={heroStyles.locationText}>Galveston Beach, TX</Text>
             </View>
             <View style={heroStyles.tokenRow}>
-              <Image source={{ uri: EmbodyAssets.heartBold }} style={heroStyles.heartIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.heartBold} style={heroStyles.heartIcon} contentFit="contain" />
               <Text style={heroStyles.tokenText}>180 Tokens</Text>
             </View>
           </View>
@@ -84,10 +84,10 @@ export default function EventDetailsScreen() {
           <View style={contentStyles.volunteersRow}>
             <View style={contentStyles.avatarsStack}>
               {[EmbodyAssets.volunteerAvatar1, EmbodyAssets.volunteerAvatar2, EmbodyAssets.volunteerAvatar3].map(
-                (uri, i) => (
+                (src, i) => (
                   <Image
                     key={i}
-                    source={{ uri }}
+                    source={src}
                     style={[contentStyles.stackAvatar, { left: i * 24 }]}
                     contentFit="cover"
                   />
@@ -104,12 +104,12 @@ export default function EventDetailsScreen() {
           {/* Date & Time */}
           <View style={contentStyles.dateTimeRow}>
             <View style={contentStyles.dateTimeItem}>
-              <Image source={{ uri: EmbodyAssets.calendarIcon }} style={contentStyles.dtIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.calendarIcon} style={contentStyles.dtIcon} contentFit="contain" />
               <Text style={contentStyles.dtText}>Nov 25th' 2025</Text>
             </View>
             <View style={contentStyles.dtDivider} />
             <View style={contentStyles.dateTimeItem}>
-              <Image source={{ uri: EmbodyAssets.calendarIcon }} style={contentStyles.dtIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.calendarIcon} style={contentStyles.dtIcon} contentFit="contain" />
               <Text style={contentStyles.dtText}>2:30 Pm - 4:00 Pm</Text>
             </View>
           </View>
@@ -146,10 +146,10 @@ export default function EventDetailsScreen() {
 
           {/* Map widget */}
           <View style={contentStyles.mapWidget}>
-            <Image source={{ uri: EmbodyAssets.mapBg }} style={StyleSheet.absoluteFillObject} contentFit="cover" />
+            <Image source={EmbodyAssets.mapBg} style={StyleSheet.absoluteFillObject} contentFit="cover" />
             {/* Map pin */}
             <View style={contentStyles.mapPin}>
-              <Image source={{ uri: EmbodyAssets.locationPin }} style={contentStyles.mapPinIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.locationPin} style={contentStyles.mapPinIcon} contentFit="contain" />
             </View>
           </View>
         </View>

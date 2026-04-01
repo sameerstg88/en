@@ -20,7 +20,7 @@ export default function SplashScreen() {
 
       {/* Centered logo */}
       <Image
-        source={{ uri: EmbodyAssets.logoDark }}
+        source={EmbodyAssets.logoDark}
         style={styles.logo}
         contentFit="contain"
       />

@@ -13,8 +13,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ScreenBackground } from '@/components/screen-background';
 import { EmbodyColors } from '@/constants/theme';
 
-const UPLOAD_ICON = 'http://localhost:3845/assets/d15aad215594b12e2e475c6c449d55e42251b5a3.svg';
-const LOCATION_ICON = 'http://localhost:3845/assets/95094261ef7c4065bbccbb0800a2350e712c2854.svg';
+const UPLOAD_ICON = require('@/assets/images/placeholder.svg');
+const LOCATION_ICON = require('@/assets/images/placeholder.svg');
 
 export default function RegisterStep2Screen() {
   const router = useRouter();
@@ -73,7 +73,7 @@ export default function RegisterStep2Screen() {
               placeholder="Enter your city"
               placeholderTextColor={EmbodyColors.darkLight}
             />
-            <Image source={{ uri: LOCATION_ICON }} style={styles.inputIcon} contentFit="contain" />
+            <Image source={LOCATION_ICON} style={styles.inputIcon} contentFit="contain" />
           </View>
         </View>
 

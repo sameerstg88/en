@@ -23,7 +23,7 @@ export default function HomeScreen() {
           <View style={styles.userInfo}>
             <View style={styles.avatarContainer}>
               <Image
-                source={{ uri: EmbodyAssets.userAvatar }}
+                source={EmbodyAssets.userAvatar}
                 style={styles.avatar}
                 contentFit="cover"
               />
@@ -31,17 +31,17 @@ export default function HomeScreen() {
             <View style={styles.userText}>
               <Text style={styles.userName}>Hello, Alex</Text>
               <View style={styles.locationRow}>
-                <Image source={{ uri: EmbodyAssets.locationPin }} style={styles.locationIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.locationPin} style={styles.locationIcon} contentFit="contain" />
                 <Text style={styles.locationText}>601 Congress Ave, Austin</Text>
               </View>
             </View>
           </View>
           <View style={styles.headerActions}>
             <TouchableOpacity style={styles.iconBtn}>
-              <Image source={{ uri: EmbodyAssets.messageIcon }} style={styles.headerIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.messageIcon} style={styles.headerIcon} contentFit="contain" />
             </TouchableOpacity>
             <TouchableOpacity style={styles.iconBtn}>
-              <Image source={{ uri: EmbodyAssets.notificationIcon }} style={styles.headerIcon} contentFit="contain" />
+              <Image source={EmbodyAssets.notificationIcon} style={styles.headerIcon} contentFit="contain" />
             </TouchableOpacity>
           </View>
         </View>
@@ -49,18 +49,18 @@ export default function HomeScreen() {
         {/* Search bar */}
         <View style={styles.searchRow}>
           <View style={styles.searchBar}>
-            <Image source={{ uri: EmbodyAssets.searchIcon }} style={styles.searchIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.searchIcon} style={styles.searchIcon} contentFit="contain" />
             <Text style={styles.searchPlaceholder}>Search gigs, events...</Text>
           </View>
           <TouchableOpacity style={styles.filterBtn}>
-            <Image source={{ uri: EmbodyAssets.filterIcon }} style={styles.filterIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.filterIcon} style={styles.filterIcon} contentFit="contain" />
           </TouchableOpacity>
         </View>
 
         {/* Featured event banner */}
         <View style={styles.featuredBanner}>
           <Image
-            source={{ uri: EmbodyAssets.featuredBanner }}
+            source={EmbodyAssets.featuredBanner}
             style={styles.bannerImage}
             contentFit="cover"
           />
@@ -80,7 +80,7 @@ export default function HomeScreen() {
         {/* Local Heroes Needed */}
         <View style={styles.sectionHeader}>
           <View style={styles.sectionTitleRow}>
-            <Image source={{ uri: EmbodyAssets.locationPinSmall }} style={styles.sectionIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.locationPinSmall} style={styles.sectionIcon} contentFit="contain" />
             <Text style={styles.sectionTitle}>Local Heroes Needed</Text>
           </View>
           <TouchableOpacity>
@@ -156,20 +156,20 @@ function EventCard({
 }) {
   return (
     <TouchableOpacity style={eventCardStyles.card} activeOpacity={0.85} onPress={onPress}>
-      <Image source={{ uri: image }} style={eventCardStyles.image} contentFit="cover" />
+      <Image source={image} style={eventCardStyles.image} contentFit="cover" />
       <View style={eventCardStyles.content}>
         <Text style={eventCardStyles.org}>{org}</Text>
         <Text style={eventCardStyles.title}>{title}</Text>
         <View style={eventCardStyles.tokenBadge}>
-          <Image source={{ uri: EmbodyAssets.heartOutline }} style={eventCardStyles.tokenIcon} contentFit="contain" />
+          <Image source={EmbodyAssets.heartOutline} style={eventCardStyles.tokenIcon} contentFit="contain" />
           <Text style={eventCardStyles.tokenText}>{tokens}</Text>
         </View>
         <View style={eventCardStyles.metaRow}>
-          <Image source={{ uri: EmbodyAssets.locationPinSmall }} style={eventCardStyles.metaIcon} contentFit="contain" />
+          <Image source={EmbodyAssets.locationPinSmall} style={eventCardStyles.metaIcon} contentFit="contain" />
           <Text style={eventCardStyles.metaText}>{location}</Text>
         </View>
         <View style={eventCardStyles.metaRow}>
-          <Image source={{ uri: EmbodyAssets.calendarIcon }} style={eventCardStyles.metaIcon} contentFit="contain" />
+          <Image source={EmbodyAssets.calendarIcon} style={eventCardStyles.metaIcon} contentFit="contain" />
           <Text style={eventCardStyles.metaText}>{date}</Text>
         </View>
         <TouchableOpacity style={eventCardStyles.joinBtn} onPress={onPress}>
@@ -197,21 +197,21 @@ function ActiveGigCard({
 }) {
   return (
     <View style={activeGigStyles.card}>
-      <Image source={{ uri: image }} style={activeGigStyles.image} contentFit="cover" />
+      <Image source={image} style={activeGigStyles.image} contentFit="cover" />
       <View style={activeGigStyles.content}>
         <Text style={activeGigStyles.org}>{org}</Text>
         <Text style={activeGigStyles.title}>{title}</Text>
         <View style={activeGigStyles.metaRow}>
-          <Image source={{ uri: EmbodyAssets.locationPinSmall }} style={activeGigStyles.icon} contentFit="contain" />
+          <Image source={EmbodyAssets.locationPinSmall} style={activeGigStyles.icon} contentFit="contain" />
           <Text style={activeGigStyles.metaText}>{location}</Text>
         </View>
         <View style={activeGigStyles.badgeRow}>
           <View style={activeGigStyles.badge}>
-            <Image source={{ uri: EmbodyAssets.heartOutline }} style={activeGigStyles.badgeIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.heartOutline} style={activeGigStyles.badgeIcon} contentFit="contain" />
             <Text style={activeGigStyles.badgeText}>{tokens}</Text>
           </View>
           <View style={activeGigStyles.badge}>
-            <Image source={{ uri: EmbodyAssets.calendarIcon }} style={activeGigStyles.badgeIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.calendarIcon} style={activeGigStyles.badgeIcon} contentFit="contain" />
             <Text style={activeGigStyles.badgeText}>{date}</Text>
           </View>
         </View>

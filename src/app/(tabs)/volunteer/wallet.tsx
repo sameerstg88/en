@@ -67,10 +67,10 @@ export default function WalletScreen() {
         <Text style={styles.headerTitle}>Wallet</Text>
         <View style={styles.headerActions}>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.messageIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.messageIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
           <TouchableOpacity style={styles.iconBtn}>
-            <Image source={{ uri: EmbodyAssets.notificationIcon }} style={styles.headerIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.notificationIcon} style={styles.headerIcon} contentFit="contain" />
           </TouchableOpacity>
         </View>
       </View>
@@ -85,7 +85,7 @@ export default function WalletScreen() {
           <View style={[styles.tokenCard, styles.tokenCardGold]}>
             <View style={styles.tokenCardContent}>
               <View style={styles.tokenLabelRow}>
-                <Image source={{ uri: EmbodyAssets.heartSmall }} style={styles.tokenLabelIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.heartSmall} style={styles.tokenLabelIcon} contentFit="contain" />
                 <Text style={styles.tokenLabel}>Earned Tokens</Text>
               </View>
               <Text style={styles.tokenAmount}>1240</Text>
@@ -96,13 +96,13 @@ export default function WalletScreen() {
           <View style={[styles.tokenCard, styles.tokenCardOutline]}>
             <View style={styles.tokenCardContent}>
               <View style={styles.tokenLabelRow}>
-                <Image source={{ uri: EmbodyAssets.redeemIcon }} style={styles.tokenLabelIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.redeemIcon} style={styles.tokenLabelIcon} contentFit="contain" />
                 <Text style={styles.tokenLabel}>Redeemed Tokens</Text>
               </View>
               <Text style={[styles.tokenAmount, styles.tokenAmountGold]}>350</Text>
             </View>
             <Image
-              source={{ uri: EmbodyAssets.redeemIcon }}
+              source={EmbodyAssets.redeemIcon}
               style={styles.redeemBgIcon}
               contentFit="contain"
             />
@@ -159,16 +159,16 @@ function ClaimRewardsTab() {
       {/* In-app perks */}
       <Text style={rewardStyles.sectionTitle}>In-app perks</Text>
       <View style={rewardStyles.couponCard}>
-        <Image source={{ uri: EmbodyAssets.couponBg }} style={StyleSheet.absoluteFillObject} contentFit="cover" />
+        <Image source={EmbodyAssets.couponBg} style={StyleSheet.absoluteFillObject} contentFit="cover" />
         <View style={rewardStyles.couponTop}>
-          <Image source={{ uri: EmbodyAssets.starIcon }} style={rewardStyles.starIcon} contentFit="contain" />
+          <Image source={EmbodyAssets.starIcon} style={rewardStyles.starIcon} contentFit="contain" />
           <View style={rewardStyles.couponLogoRow}>
-            <Image source={{ uri: EmbodyAssets.logoDark }} style={rewardStyles.couponLogo} contentFit="contain" />
+            <Image source={EmbodyAssets.logoDark} style={rewardStyles.couponLogo} contentFit="contain" />
             <View style={rewardStyles.couponTextBlock}>
               <Text style={rewardStyles.couponTitle}>Next Gig Token Boost</Text>
               <View style={rewardStyles.couponCostRow}>
                 <Text style={rewardStyles.couponCostLabel}>Cost: </Text>
-                <Image source={{ uri: EmbodyAssets.heartBold }} style={rewardStyles.couponHeartIcon} contentFit="contain" />
+                <Image source={EmbodyAssets.heartBold} style={rewardStyles.couponHeartIcon} contentFit="contain" />
                 <Text style={rewardStyles.couponCostValue}>10 Tokens</Text>
               </View>
             </View>
@@ -204,11 +204,11 @@ function VoucherCard({ voucher }: { voucher: Voucher }) {
   return (
     <View style={voucherStyles.card}>
       {/* Background photo */}
-      <Image source={{ uri: voucher.image }} style={voucherStyles.bg} contentFit="cover" />
+      <Image source={voucher.image} style={voucherStyles.bg} contentFit="cover" />
       {/* Bottom ticket section */}
       <View style={voucherStyles.ticket}>
         <View style={voucherStyles.ticketRow}>
-          <Image source={{ uri: voucher.logo }} style={voucherStyles.logo} contentFit="cover" />
+          <Image source={voucher.logo} style={voucherStyles.logo} contentFit="cover" />
           <View style={voucherStyles.ticketText}>
             <Text style={voucherStyles.brand} numberOfLines={1}>{voucher.brand}</Text>
             <Text style={voucherStyles.tagline} numberOfLines={1}>{voucher.tagline}</Text>
@@ -217,7 +217,7 @@ function VoucherCard({ voucher }: { voucher: Voucher }) {
         <View style={voucherStyles.divider} />
         <View style={voucherStyles.ticketFooter}>
           <View style={voucherStyles.tokenRow}>
-            <Image source={{ uri: EmbodyAssets.heartBold }} style={voucherStyles.heartIcon} contentFit="contain" />
+            <Image source={EmbodyAssets.heartBold} style={voucherStyles.heartIcon} contentFit="contain" />
             <Text style={voucherStyles.tokenText}>{voucher.tokens} tokens</Text>
           </View>
           <TouchableOpacity>
@@ -234,7 +234,7 @@ function TransactionRow({ tx }: { tx: Transaction }) {
   return (
     <View style={txStyles.row}>
       <View style={txStyles.iconBox}>
-        <Image source={{ uri: icon }} style={txStyles.icon} contentFit="contain" />
+        <Image source={icon} style={txStyles.icon} contentFit="contain" />
       </View>
       <View style={txStyles.info}>
         <Text style={txStyles.title}>{tx.title}</Text>
@@ -242,12 +242,12 @@ function TransactionRow({ tx }: { tx: Transaction }) {
       </View>
       <View style={txStyles.amountRow}>
         <Image
-          source={{ uri: tx.positive ? EmbodyAssets.plusIcon : EmbodyAssets.minusIcon }}
+          source={tx.positive ? EmbodyAssets.plusIcon : EmbodyAssets.minusIcon}
           style={txStyles.signIcon}
           contentFit="contain"
         />
         <Text style={txStyles.amount}>{tx.amount}</Text>
-        <Image source={{ uri: EmbodyAssets.heartBold }} style={txStyles.heartIcon} contentFit="contain" />
+        <Image source={EmbodyAssets.heartBold} style={txStyles.heartIcon} contentFit="contain" />
       </View>
     </View>
   );
