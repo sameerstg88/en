@@ -10,7 +10,7 @@ interface ScreenBackgroundProps {
 export function ScreenBackground({ children, style }: ScreenBackgroundProps) {
   return (
     <ImageBackground
-      source={{ uri: EmbodyAssets.screenBg }}
+      source={require('@/assets/images/bg_role.png')}
       style={[styles.bg, style]}
       resizeMode="cover"
       // Cream fallback while image loads or if MCP server is unavailable

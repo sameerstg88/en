@@ -10,7 +10,7 @@ export default function SplashScreen() {
     <TouchableOpacity
       style={styles.container}
       activeOpacity={1}
-      onPress={() => router.push('/(auth)/choose-role')}
+      onPress={() => router.push('/(auth)/onboarding-1')}
     >
       {/* Dark gradient background */}
       <View style={styles.bg} />

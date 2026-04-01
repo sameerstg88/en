@@ -18,7 +18,7 @@ export default function ChooseRoleScreen() {
       <View style={[styles.container, { paddingTop: insets.top + 20 }]}>
         {/* Logo */}
         <Image
-          source={{ uri: EmbodyAssets.logoLight }}
+          source={require('@/assets/images/logo.png')}
           style={styles.logo}
           contentFit="contain"
         />
@@ -40,7 +40,7 @@ export default function ChooseRoleScreen() {
             onPress={() => handleRole('volunteer')}
           >
             <Image
-              source={{ uri: EmbodyAssets.volunteerCard }}
+              source={require('@/assets/images/volunteer_role.png')}
               style={styles.cardImage}
               contentFit="cover"
             />
@@ -56,7 +56,7 @@ export default function ChooseRoleScreen() {
             onPress={() => handleRole('organization')}
           >
             <Image
-              source={{ uri: EmbodyAssets.orgCard }}
+              source={require('@/assets/images/org_role.png')}
               style={styles.cardImage}
               contentFit="cover"
             />
