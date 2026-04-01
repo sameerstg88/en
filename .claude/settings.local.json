@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp:*)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); projects=d.get\\(''''projects'''',{}\\); [print\\(k\\) for k in projects.keys\\(\\)]\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); proj=d.get\\(''''projects'''',{}\\).get\\(''''C:/Users/sameer.ahmed/Documents/embody-now'''',{}\\); print\\(json.dumps\\(proj.get\\(''''mcpServers'''',{}\\), indent=2\\)\\)\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\(''''mcpServers'''',{}\\), indent=2\\)\\)\")",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); proj=d.get\\(''''projects'''',{}\\).get\\(''''C:/Users/sameer.ahmed/Documents/embody-now'''',{}\\); print\\(json.dumps\\(proj, indent=2\\)\\)\")",
+      "Bash(curl:*)",
+      "mcp__figma-desktop__get_metadata",
+      "mcp__figma-desktop__get_screenshot",
+      "mcp__figma-desktop__get_design_context",
+      "Bash(node:*)",
+      "Bash(grep -v \"^$\")",
+      "Bash(npx tsc:*)",
+      "Bash(find C:/Users/sameer.ahmed/Documents/embody-now/.claude/worktrees/agent-a58293a9 -name *.d.ts -not -path */node_modules/*)"
+    ]
+  }
+}
