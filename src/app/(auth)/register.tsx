@@ -15,17 +15,17 @@ import { EmbodyColors } from '@/constants/theme';
 
 // Registration step 1 assets from Figma
 const ICONS = {
-  heart: require('@/assets/images/placeholder.svg'),
-  leaf: require('@/assets/images/placeholder.svg'),
-  food: require('@/assets/images/placeholder.svg'),
-  ambulance: require('@/assets/images/placeholder.svg'),
-  sport: require('@/assets/images/placeholder.svg'),
-  education: require('@/assets/images/placeholder.svg'),
-  health: require('@/assets/images/placeholder.svg'),
-  plus: require('@/assets/images/placeholder.svg'),
-  tools: require('@/assets/images/placeholder.svg'),
-  search: require('@/assets/images/placeholder.svg'),
-  cross: require('@/assets/images/placeholder.svg'),
+  heart: require('@/assets/images/heart.svg'),
+  leaf: require('@/assets/images/leaf.svg'),
+  food: require('@/assets/images/food.svg'),
+  ambulance: require('@/assets/images/ambulance.svg'),
+  sport: require('@/assets/images/sport.svg'),
+  education: require('@/assets/images/education.svg'),
+  health: require('@/assets/images/health.svg'),
+  plus: require('@/assets/images/plus.svg'),
+  tools: require('@/assets/images/tools.svg'),
+  search: require('@/assets/images/search.svg'),
+  cross: require('@/assets/images/cross.svg'),
 };
 
 const ALL_CAUSES = [

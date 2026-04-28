@@ -14,7 +14,7 @@ import { ScreenBackground } from '@/components/screen-background';
 import { EmbodyColors } from '@/constants/theme';
 
 const UPLOAD_ICON = require('@/assets/images/placeholder.svg');
-const LOCATION_ICON = require('@/assets/images/placeholder.svg');
+const LOCATION_ICON = require('@/assets/images/locationPin.svg');
 
 export default function RegisterStep2Screen() {
   const router = useRouter();
